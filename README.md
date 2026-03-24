@@ -4,8 +4,6 @@
 
 - <b>CTF Write-ups</b>
   - [Vulnlawyers](https://github.com/joshmadakor1/Algorithms-Practice)
-- <b>PowerShell</b>
-  - [Active Directory Bulk User Creation](https://github.com/joshmadakor1/AD_PS)
 
 <h2> 🤳 Connect with me:</h2>
 
