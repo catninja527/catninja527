@@ -3,7 +3,7 @@
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 
 - <b>CTF Write-ups</b>
-  - [Vulnlawyers](https://github.com/joshmadakor1/Algorithms-Practice)
+  - [Pickle Rick](https://github.com/joshmadakor1/Algorithms-Practice)
 
 <h2> 🤳 Connect with me:</h2>
 
